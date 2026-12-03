@@ -1,0 +1,40 @@
+{
+    "name": "falconmedia/magento2-agentic-checkout-mollie",
+    "description": "Mollie hosted checkout pay URL provider for the FalconMedia ACP agentic checkout",
+    "type": "magento2-module",
+    "version": "0.1.0",
+    "license": "MIT",
+    "keywords": [
+        "magento2",
+        "mage-os",
+        "acp",
+        "agentic-commerce",
+        "mollie"
+    ],
+    "authors": [
+        {
+            "name": "Henk Valk",
+            "email": "henk@falconmedia.nl",
+            "homepage": "https://www.falconmedia.nl"
+        }
+    ],
+    "require": {
+        "php": ">=8.2",
+        "falconmedia/magento2-agentic-checkout": "^0.1",
+        "magento/framework": "*",
+        "magento/module-sales": "*",
+        "magento/module-store": "*",
+        "mollie/magento2": "^3.2"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.5 || ^10.0"
+    },
+    "autoload": {
+        "files": [
+            "src/registration.php"
+        ],
+        "psr-4": {
+            "FalconMedia\\AgenticCheckoutMollie\\": "src/"
+        }
+    }
+}
