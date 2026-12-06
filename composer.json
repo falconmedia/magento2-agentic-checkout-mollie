@@ -2,7 +2,7 @@
     "name": "falconmedia/magento2-agentic-checkout-mollie",
     "description": "Mollie hosted checkout pay URL provider for the FalconMedia ACP agentic checkout",
     "type": "magento2-module",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "license": "MIT",
     "keywords": [
         "magento2",
@@ -20,7 +20,7 @@
     ],
     "require": {
         "php": ">=8.2",
-        "falconmedia/magento2-agentic-checkout": "^0.1",
+        "falconmedia/magento2-agentic-checkout": "^0.1 || ^0.2",
         "magento/framework": "*",
         "magento/module-sales": "*",
         "magento/module-store": "*",

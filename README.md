@@ -6,8 +6,8 @@ No card data passes through the store or the agent.
 
 ## Requirements
 
-- `falconmedia/magento2-agentic-checkout` ^0.1
-- `mollie/magento2` ^3.0, configured with a working API key
+- `falconmedia/magento2-agentic-checkout` ^0.1 || ^0.2
+- `mollie/magento2` ^3.2, configured with a working API key
 
 ## Installation
 
