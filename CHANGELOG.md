@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2 - 2026-12-28
+
+- Works with `falconmedia/magento2-agentic-checkout` 0.3.
+
 ## 0.1.1 - 2026-12-06
 
 - Pay URL uses the store frontend URL, is only returned while the order awaits payment, and reuses an existing payment token.
